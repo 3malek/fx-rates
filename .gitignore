@@ -1,0 +1,13 @@
+src/main/java/umalik/fxrateapp/ApiClient.java
+src/main/java/umalik/fxrateapp/RatesService.java
+src/main/java/umalik/fxrateapp/DataStorage.java
+src/main/java/umalik/fxrateapp/JsonDatum.java
+src/main/java/umalik/fxrateapp/DataManager.java
+src/main/resources/
+src/test/
+target/
+.idea/
+.mvn/
+HELP.md
+mvnw
+mvnw.cmd
